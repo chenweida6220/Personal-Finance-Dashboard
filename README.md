@@ -18,17 +18,17 @@ Acting as a Banking Analyst, the task was to transform raw financial data—incl
 ![Personal Banking Dashboard](/Personal%20Finance/Personal%20Banking_dashboard.png)
 
 # Key Findings
-## 1. Major Positive Shift in Income Stream
+### 1. Major Positive Shift in Income Stream
 - The user's income profile transformed significantly. They relied on gig economy work (Waiting Tables, Uber Courier) early in the year but secured a stable, high-paying Data Analyst Salary starting in May.
-## 2. Household Costs are the Primary Financial Burden
+### 2. Household Costs are the Primary Financial Burden
 - The single largest area of spending is on Household expenses, which constitutes the vast majority of the expense pie chart.
-## 3. A Significant One-Time Spending Event in June
+### 3. A Significant One-Time Spending Event in June
 - There was a major spike in expenses in June, far exceeding any other month.
-## 4. Discretionary Spending is Under Control
+### 4. Discretionary Spending is Under Control
 - Despite the high household costs, spending on purely discretionary categories like Leisure is relatively low and managed.
-## 5. Gig Economy Income was Supplemented by a Secondary Source
+### 5. Gig Economy Income was Supplemented by a Secondary Source
 - Before the salaried position, the user had a diversified gig income, not relying on a single platform.
-## 6. The Budget Was Severely Impacted by Unplanned Expenses
+### 6. The Budget Was Severely Impacted by Unplanned Expenses
 - The user's financial stability was tested by unplanned costs, both in March (new TV, microwave) and especially in June (home repairs and office setup).
 
 # Technologies
